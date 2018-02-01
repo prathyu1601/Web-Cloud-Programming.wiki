@@ -1,4 +1,4 @@
-**# Objective:**
+# **Objective:**
 To develop a course registration page website with different levels of education.
 
 # **Features:**
