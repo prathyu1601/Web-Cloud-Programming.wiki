@@ -18,3 +18,7 @@ b)	selecting the semester for registration
 c)	selecting the career options
 
 ![](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Lab-1/Documentation/Images/1.JPG)
+
+ii.	By selecting the above three options, then the user will be displayed the available classes information and ratings and reviews of course.
+If any one of the options are not selected we get a error message as below:
+![](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Lab-1/Documentation/Images/2.JPG)
