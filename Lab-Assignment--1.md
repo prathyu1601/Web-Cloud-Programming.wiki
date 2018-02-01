@@ -17,4 +17,4 @@ a)	select different levels of education,
 b)	selecting the semester for registration
 c)	selecting the career options
 
-![index img](Web-Cloud-Programming/Lab-1/Documentation/Images/1.JPG)
+![](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Lab-1/Documentation/Images/1.JPG)
