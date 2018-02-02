@@ -17,6 +17,7 @@ a)	select different levels of education,
 b)	selecting the semester for registration
 c)	selecting the career options
 
+![index page](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Assignment1/Documentation/Images/1.JPG)
 ![](https://github.com/prathyu1601/Web-Cloud-Programming/tree/master/Assignment1/Documentation/Images/1.JPG)
 
 ii.	By selecting the above three options, then the user will be displayed the available classes information and ratings and reviews of course.
