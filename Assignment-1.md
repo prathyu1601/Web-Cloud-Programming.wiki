@@ -24,19 +24,19 @@ If any one of the options are not selected we get a error message as below:
 ![](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Assignment1/Documentation/Images/2.JPG)
 
 This field validation is done by using javascript snippet below:
-![](https://github.com/prathyu1601/Web-Cloud-Programming/tree/master/Assignment1/Documentation/Images/3.JPG)
+![](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Assignment1/Documentation/Images/3.JPG)
 When all the three options are selected user is displayed with the table of available classes as below:
-![](https://github.com/prathyu1601/Web-Cloud-Programming/tree/master/Assignment1/Documentation/Images/4.JPG)
+![](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Assignment1/Documentation/Images/4.JPG)
 When the course image or the URL is clicked, user is re-directed to Registration page where Total number of seats in course and Available seats are displayed.
-![](https://github.com/prathyu1601/Web-Cloud-Programming/tree/master/Assignment1/Documentation/Images/5.JPG)
+![](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Assignment1/Documentation/Images/5.JPG)
 When user clicks on the Register button, a success message is displayed, and the available seats are updated.
-![](https://github.com/prathyu1601/Web-Cloud-Programming/tree/master/Assignment1/Documentation/Images/6.JPG)
-![](https://github.com/prathyu1601/Web-Cloud-Programming/tree/master/Assignment1/Documentation/Images/7.JPG)
+![](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Assignment1/Documentation/Images/6.JPG)
+![](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Assignment1/Documentation/Images/7.JPG)
 The table value updation is done by using below snippet:
-![](https://github.com/prathyu1601/Web-Cloud-Programming/tree/master/Assignment1/Documentation/Images/8.JPG)
+![](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Assignment1/Documentation/Images/8.JPG)
 Both the Index.html and Registration.html pages are responsive.
-![](https://github.com/prathyu1601/Web-Cloud-Programming/tree/master/Assignment1/Documentation/Images/9.JPG)
-![](https://github.com/prathyu1601/Web-Cloud-Programming/tree/master/Assignment1/Documentation/Images/10.JPG)
-![](https://github.com/prathyu1601/Web-Cloud-Programming/tree/master/Assignment1/Documentation/Images/11.JPG)
-![](https://github.com/prathyu1601/Web-Cloud-Programming/tree/master/Assignment1/Documentation/Images/12.JPG)
-![](https://github.com/prathyu1601/Web-Cloud-Programming/tree/master/Assignment1/Documentation/Images/13.JPG)
+![](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Assignment1/Documentation/Images/9.JPG)
+![](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Assignment1/Documentation/Images/10.JPG)
+![](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Assignment1/Documentation/Images/11.JPG)
+![](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Assignment1/Documentation/Images/12.JPG)
+![](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Assignment1/Documentation/Images/13.JPG)
