@@ -20,12 +20,12 @@ Code Snippet
 ![snippet](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Assignment-2/Images/apisnippet.JPG)
 Tic-Tac Toe Game
 Features and execution steps:
-•	Initially the board is displayed or by clicking on reset button the board is cleared
-•	Either Player 1(O) or Player 2(X) wins the game until the board is filled out then it’s a tie
-•	Player wins the game if the three matches are vertical
-•	Players can also if the three matches are diagonal
-•	If the total board is filled out, then neither of the players win and it’s a tie
-•	Below are the screenshots of the game.
+Initially the board is displayed or by clicking on reset button the board is cleared.
+Either Player 1(O) or Player 2(X) wins the game until the board is filled out then it’s a tie.
+Player wins the game if the three matches are vertical.
+Players can also if the three matches are diagonal.
+If the total board is filled out, then neither of the players win and it’s a tie.
+Below are the screenshots of the game.
 ![game](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Assignment-2/Images/game1.JPG)
 ![](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Assignment-2/Images/game2.JPG)
 ![](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Assignment-2/Images/game3.JPG)
