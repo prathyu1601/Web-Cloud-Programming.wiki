@@ -16,3 +16,11 @@ Snippet:
 ### **Features and execution steps:**
 * Twitter developer account is created for obtaining the API Key, callback and authentication tokens
 
+* For the social login connection, I’ve used Auth0.com for obtaining the consumer key and consumer secret.
+
+
+* On clicking the authorize button results are displayed in tree format
+
+* The resultant json is visualized using the d3.js as a tree to implement zoom in and zoom out
+
+* Zoom in and Zoom out functionality is also done using d3.js
