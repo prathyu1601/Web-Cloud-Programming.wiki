@@ -25,7 +25,6 @@ Snippet:
 ![](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Assignment-3/Documentation/Images/twitter8.JPG)
 * The resultant json is visualized using the d3.js as a tree to implement zoom in and zoom out
 ![](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Assignment-3/Documentation/Images/twitter7.JPG)
-![](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Assignment-3/Documentation/Images/twitter1.JPG)
 * Zoom in and Zoom out functionality is also done using d3.js
 ![](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Assignment-3/Documentation/Images/zoomout.JPG)
 ![](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Assignment-3/Documentation/Images/twitter6.JPG)
