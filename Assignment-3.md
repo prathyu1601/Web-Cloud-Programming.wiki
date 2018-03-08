@@ -11,9 +11,8 @@
 
 Snippet:
 
-
-## **Twitter API: **
-### **Features and execution steps:**
+## **Twitter API:**
+### _Features and execution steps:_
 * Twitter developer account is created for obtaining the API Key, callback and authentication tokens
 
 * For the social login connection, I’ve used Auth0.com for obtaining the consumer key and consumer secret.
