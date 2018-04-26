@@ -35,7 +35,7 @@ To develop an android mobile app which recognizes the Facial features landmarks 
 
 * This mobile app detects the facial feature landmarks like eyes, nose and mouth etc., and status of left eye, right eye and smile probability for a given input image. In this app I’ve used Google Mobile Vision face detect API in photos for classification. There by we get Smile probability, whether the person in the image Right Eye, Left Eye are open or closed and Smiling or not by getting the probabilities.
 
-
+![](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/Mobile%20Lab2/Documentation/Images/part2.JPG)
 
 
 
