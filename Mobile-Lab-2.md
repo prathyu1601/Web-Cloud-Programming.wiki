@@ -1,4 +1,4 @@
-# **OBJECTIVE:**
+## **OBJECTIVE:**
 
 To develop Android mobile applications given below:
 
@@ -8,7 +8,7 @@ To complete the Step Counter pedometer application with the given TODO instructi
 ## **Part – II:** Google Mobile Vision API for Face detection with landmarks
 To develop an android mobile app which recognizes the Facial features landmarks like eyes, smile, nose etc. and then process the given input image and finding the probabilities of Smile and status of the left eye and right eye.
 
-# **FEATURES & STEPS OF EXECUTION:**
+## **FEATURES & STEPS OF EXECUTION:**
 
 ### Part – I: Step Counter
 * Step Counter mobile application counts the Number of Steps as we walk, run or motion of our device. This counting of the steps is done by using Accelerometer sensor in the device.
