@@ -29,6 +29,10 @@ If the user says "**Thank you my Medical Assistant**". It responses with "**Than
 
 ![](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/ICP6/Documentation/takecare.jpg)
 
+The overall conversation is captured as below
+
+![](https://github.com/prathyu1601/Web-Cloud-Programming/blob/master/ICP6/Documentation/medicalAssistant.jpg)
+
 ## REFERENCES
 * https://code.tutsplus.com/tutorials/use-text-to-speech-on-android-to-read-out-incoming-messages--cms-22524
 * https://github.com/tutsplus/Android-TextToSpeech/tree/master/SMSReader/src/com/hathy/smsreader
