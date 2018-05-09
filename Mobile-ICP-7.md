@@ -14,4 +14,7 @@ To develop an android application using Calendar API and manually generating sig
 ## **Steps for Execution**
 
 ## **References**
+http://abhiandroid.com/ui/calendarview
+https://developer.android.com/reference/android/widget/CalendarView
+https://www.youtube.com/watch?v=YWRLxgZej6s
 
